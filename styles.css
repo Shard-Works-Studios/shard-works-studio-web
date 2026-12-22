@@ -391,3 +391,26 @@ ol, ul { padding: 0; list-style: none; }
 @media (max-width: 380px) {
   .channels { grid-template-columns: 1fr; }
 }
+
+/* ---------- Spawn app bar ---------- */
+
+.spawn-app {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(230px, 0.32fr);
+  gap: 28px;
+  align-items: center;
+  padding: 26px 0 28px;
+  border-bottom: 1px solid var(--line);
+}
+.spawn-app .kicker { margin-bottom: 8px; }
+.spawn-app-title {
+  font-weight: 700;
+  font-size: clamp(26px, 2.8vw, 38px);
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+.spawn-app-desc { margin-top: 10px; color: #cfcec8; max-width: 60ch; }
+
+@media (max-width: 760px) {
+  .spawn-app { grid-template-columns: 1fr; gap: 18px; padding: 22px 0 26px; }
+}

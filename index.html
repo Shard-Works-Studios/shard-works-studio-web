@@ -14,7 +14,7 @@
   <script src="app.js" defer></script>
 </head>
 <body>
-  <a class="skip" href="#downloads">Skip to downloads</a>
+  <a class="skip" href="#games">Skip to games</a>
 
   <header class="site-header">
     <div class="wrap header-inner">
@@ -23,8 +23,8 @@
         <span class="brand-name">Shard Works<br>Studios</span>
       </a>
       <nav class="nav" aria-label="Sections">
-        <a href="#downloads"><span class="nav-num">01</span>Downloads</a>
-        <a href="#games"><span class="nav-num">02</span>Games</a>
+        <a href="#games"><span class="nav-num">01</span>Games</a>
+        <a href="#downloads"><span class="nav-num">02</span>Downloads</a>
         <a href="#channels"><span class="nav-num">03</span>Channels</a>
       </nav>
       <a class="header-gh" href="https://github.com/Shardscape-Studio" rel="noopener">GitHub<span aria-hidden="true"> ↗</span></a>
@@ -54,17 +54,74 @@
       <div class="hero-foot">
         <p class="hero-lede">An indie studio making games for Spawn and desktop, and streaming tools for people who go live.</p>
         <ul class="hero-jumps">
-          <li><a href="#dl-obst"><span class="mono">01</span>Off-Brand Studio<span aria-hidden="true"> ↓</span></a></li>
-          <li><a href="#dl-shardfall"><span class="mono">02</span>Shardfall<span aria-hidden="true"> ↓</span></a></li>
-          <li><a href="#games"><span class="mono">03</span>Games<span aria-hidden="true"> ↓</span></a></li>
+          <li><a href="https://www.spawn.co/@mattdank3eyes/shardscape-living-world" rel="noopener"><span class="mono">01</span>Shardscape<span aria-hidden="true"> ↗</span></a></li>
+          <li><a href="https://www.spawn.co/@mattdank3eyes/shard-city-stories-neon-lights" rel="noopener"><span class="mono">02</span>Shard City Stories<span aria-hidden="true"> ↗</span></a></li>
+          <li><a href="#downloads"><span class="mono">03</span>Downloads<span aria-hidden="true"> ↓</span></a></li>
         </ul>
       </div>
     </section>
 
-    <!-- 01 Downloads -->
-    <section id="downloads" class="section wrap" aria-labelledby="downloads-title">
+    <!-- 01 Games -->
+    <section id="games" class="section wrap" aria-labelledby="games-title">
       <header class="section-head">
         <span class="section-num mono">01</span>
+        <h2 id="games-title">Games</h2>
+        <p class="section-note mono">Spawn games play in the browser</p>
+      </header>
+
+      <div class="spawn-app">
+        <div class="spawn-app-text">
+          <p class="kicker mono">Spawn app · Windows, macOS, Linux</p>
+          <p class="spawn-app-title">Get the Spawn app</p>
+          <p class="spawn-app-desc">Spawn's desktop app for Windows, macOS and Linux. Spawn games also play in the browser.</p>
+        </div>
+        <a class="btn btn-solid" href="https://www.spawn.co/download" rel="noopener">Download Spawn App<span aria-hidden="true"> ↓</span></a>
+      </div>
+
+      <ol class="games">
+        <li class="game">
+          <span class="game-idx mono" aria-hidden="true">01</span>
+          <div class="game-main">
+            <h3>Shardscape: Living World</h3>
+            <p>An action MMORPG under the Aether Beacon. Ride out of Gearhaven and fight alongside strangers when the Eiko break through.</p>
+          </div>
+          <p class="status mono"><span class="dot" aria-hidden="true"></span>Live on Spawn</p>
+          <a class="btn btn-line" href="https://www.spawn.co/@mattdank3eyes/shardscape-living-world" rel="noopener">Play on Spawn<span aria-hidden="true"> ↗</span></a>
+        </li>
+        <li class="game">
+          <span class="game-idx mono" aria-hidden="true">02</span>
+          <div class="game-main">
+            <h3>Shard City Stories: Neon Lights</h3>
+            <p>A solo story. Steal, shoot and drive your crew through a neon coastal city.</p>
+          </div>
+          <p class="status mono"><span class="dot" aria-hidden="true"></span>Live on Spawn</p>
+          <a class="btn btn-line" href="https://www.spawn.co/@mattdank3eyes/shard-city-stories-neon-lights" rel="noopener">Play on Spawn<span aria-hidden="true"> ↗</span></a>
+        </li>
+        <li class="game">
+          <span class="game-idx mono" aria-hidden="true">03</span>
+          <div class="game-main">
+            <h3>Shardzone</h3>
+            <p>A battle royale in development.</p>
+          </div>
+          <p class="status status-dev mono"><span class="dot dot-hollow" aria-hidden="true"></span>Dev build · Playtesters wanted</p>
+          <span class="game-nolink mono" aria-hidden="true">—</span>
+        </li>
+        <li class="game">
+          <span class="game-idx mono" aria-hidden="true">04</span>
+          <div class="game-main">
+            <h3>Shardfall</h3>
+            <p>Painterly fantasy MMO-lite. The Godot build is downloadable now through the launcher; the S&amp;Box edition is in development.</p>
+          </div>
+          <p class="status mono"><span class="dot" aria-hidden="true"></span>Godot build out</p>
+          <a class="btn btn-line" href="#dl-shardfall">Get the launcher<span aria-hidden="true"> ↓</span></a>
+        </li>
+      </ol>
+    </section>
+
+    <!-- 02 Downloads -->
+    <section id="downloads" class="section wrap" aria-labelledby="downloads-title">
+      <header class="section-head">
+        <span class="section-num mono">02</span>
         <h2 id="downloads-title">Downloads</h2>
         <p class="section-note mono">Latest release, straight from GitHub</p>
       </header>
@@ -134,57 +191,6 @@
           <div class="spec-actions">
             <a class="btn btn-line" href="https://github.com/MattDank3eyes/openreel-video" rel="noopener">View on GitHub<span aria-hidden="true"> ↗</span></a>
           </div>
-        </li>
-      </ol>
-    </section>
-
-    <!-- 02 Games -->
-    <section id="games" class="section wrap" aria-labelledby="games-title">
-      <header class="section-head">
-        <span class="section-num mono">02</span>
-        <h2 id="games-title">Games</h2>
-        <p class="section-note mono">Spawn games play in the browser</p>
-      </header>
-
-      <ol class="games">
-        <li class="game">
-          <span class="game-idx mono" aria-hidden="true">01</span>
-          <div class="game-main">
-            <h3>Shardscape: Living World</h3>
-            <p>An action MMORPG under the Aether Beacon. Ride out of Gearhaven and fight alongside strangers when the Eiko break through.</p>
-          </div>
-          <p class="status mono"><span class="dot" aria-hidden="true"></span>Live on Spawn</p>
-          <a class="btn btn-line" href="https://www.spawn.co/@mattdank3eyes/shardscape-living-world" rel="noopener">Play on Spawn<span aria-hidden="true"> ↗</span></a>
-        </li>
-
-        <li class="game">
-          <span class="game-idx mono" aria-hidden="true">02</span>
-          <div class="game-main">
-            <h3>Shard City Stories: Neon Lights</h3>
-            <p>A solo story. Steal, shoot and drive your crew through a neon coastal city.</p>
-          </div>
-          <p class="status mono"><span class="dot" aria-hidden="true"></span>Live on Spawn</p>
-          <a class="btn btn-line" href="https://www.spawn.co/@mattdank3eyes/shard-city-stories-neon-lights" rel="noopener">Play on Spawn<span aria-hidden="true"> ↗</span></a>
-        </li>
-
-        <li class="game">
-          <span class="game-idx mono" aria-hidden="true">03</span>
-          <div class="game-main">
-            <h3>Shardfall</h3>
-            <p>Painterly fantasy MMO-lite. The Godot build is downloadable now through the launcher; the S&amp;Box edition is in development.</p>
-          </div>
-          <p class="status mono"><span class="dot" aria-hidden="true"></span>Godot build out</p>
-          <a class="btn btn-line" href="#dl-shardfall">Get the launcher<span aria-hidden="true"> ↑</span></a>
-        </li>
-
-        <li class="game">
-          <span class="game-idx mono" aria-hidden="true">04</span>
-          <div class="game-main">
-            <h3>Shardzone</h3>
-            <p>A battle royale in development.</p>
-          </div>
-          <p class="status status-dev mono"><span class="dot dot-hollow" aria-hidden="true"></span>Dev build · Playtesters wanted</p>
-          <span class="game-nolink mono" aria-hidden="true">—</span>
         </li>
       </ol>
     </section>
