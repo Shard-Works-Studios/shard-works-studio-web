@@ -321,7 +321,7 @@ ol, ul { padding: 0; list-style: none; }
 
 .channels {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   border-left: 1px solid var(--line);
 }
 .channels li { border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
@@ -335,7 +335,7 @@ ol, ul { padding: 0; list-style: none; }
   transition: background-color 120ms linear, color 120ms linear;
 }
 .ch-name { font-weight: 600; font-size: 24px; letter-spacing: -0.02em; }
-.ch-handle { grid-column: 1; color: var(--muted); align-self: end; }
+.ch-handle { grid-column: 1; color: var(--muted); align-self: end; overflow-wrap: anywhere; }
 .ch-arrow { grid-column: 2; grid-row: 1; font-family: var(--mono); }
 .channels a:hover { background: var(--bone); color: var(--ink); }
 .channels a:hover .ch-handle { color: var(--ink); }
@@ -366,7 +366,7 @@ ol, ul { padding: 0; list-style: none; }
   .game { grid-template-columns: 40px minmax(0, 1fr) minmax(200px, 0.6fr); }
   .game .status { grid-column: 2; }
   .game .btn, .game-nolink { grid-column: 3; grid-row: 1 / span 2; }
-  .channels { grid-template-columns: repeat(2, 1fr); }
+  .channels { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 760px) {
@@ -417,9 +417,10 @@ ol, ul { padding: 0; list-style: none; }
   .channels { grid-template-columns: 1fr; }
 }
 
-/* ---------- Spawn app bar ---------- */
+/* ---------- Feature bars (Spawn app, Off-Brand Studio site) ---------- */
 
-.spawn-app {
+.spawn-app,
+.feature-bar {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(230px, 0.32fr);
   gap: 28px;
@@ -429,17 +430,21 @@ ol, ul { padding: 0; list-style: none; }
   border: 1px solid var(--line);
   background: var(--panel);
 }
-.spawn-app .kicker { margin-bottom: 8px; }
-.spawn-app-title {
+.spawn-app .kicker,
+.feature-bar .kicker { margin-bottom: 8px; }
+.spawn-app-title,
+.feature-bar-title {
   font-weight: 700;
   font-size: clamp(26px, 2.8vw, 38px);
   line-height: 1;
   letter-spacing: -0.03em;
 }
-.spawn-app-desc { margin-top: 10px; color: #cfcec8; max-width: 60ch; }
+.spawn-app-desc,
+.feature-bar-desc { margin-top: 10px; color: #cfcec8; max-width: 60ch; }
 
 @media (max-width: 760px) {
-  .spawn-app { grid-template-columns: 1fr; gap: 18px; padding: 18px 16px; }
+  .spawn-app,
+  .feature-bar { grid-template-columns: 1fr; gap: 18px; padding: 18px 16px; }
 }
 
 /* ---------- Install notes ---------- */
