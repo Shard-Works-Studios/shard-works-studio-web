@@ -1,6 +1,6 @@
 # Shard Works Studios — Official Site
 
-Static site for Shard Works Studios: downloads (Off-Brand Studio, Shardfall, OBSTcut), games, and channels.
+Static site for Shard Works Studios: Off-Brand Studio (website and downloads), Shardfall, OBSTcut, games, and channels.
 
 - Plain HTML, CSS and vanilla JavaScript. No build step, no dependencies.
 - Fonts (Space Grotesk, JetBrains Mono) and the shard logo are self-hosted in `assets/`.
