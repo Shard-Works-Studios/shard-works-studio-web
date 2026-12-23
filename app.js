@@ -10,13 +10,13 @@
 const RELEASES = [
   {
     id: "obst",
-    repo: "Shardscape-Studio/Off-Brand-Stream-Tools-Releases",
+    repo: "Shard-Works-Studios/Off-Brand-Stream-Tools-Releases",
     tagPrefix: "broadcaster-alpha-",
     files: { download: /\.AppImage$/i },
   },
   {
     id: "shardfall",
-    repo: "Shardscape-Studio/Shardfall-Releases",
+    repo: "Shard-Works-Studios/Shardfall-Releases",
     tagPrefix: "v",
     files: {
       "download-windows": /^ShardfallLauncher\.exe$/i,
@@ -89,6 +89,12 @@ async function refresh(product) {
 
   const size = row.querySelector('[data-field="size"]');
   if (size) size.textContent = Object.values(assets).map((a) => formatMB(a.size)).join(" / ");
+
+  const sizeWindows = row.querySelector('[data-field="size-windows"]');
+  if (sizeWindows && assets["download-windows"]) sizeWindows.textContent = formatMB(assets["download-windows"].size);
+
+  const sizeLinux = row.querySelector('[data-field="size-linux"]');
+  if (sizeLinux && assets["download-linux"]) sizeLinux.textContent = formatMB(assets["download-linux"].size);
 }
 
 for (const product of RELEASES) {
