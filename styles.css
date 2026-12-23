@@ -19,6 +19,7 @@
   --muted: #a3a29c;
   --line: #2a2a2c;
   --line-strong: #f4f3ee;
+  --panel: #111113;
   --signal: #d9ff00;
 
   --sans: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
@@ -213,14 +214,32 @@ ol, ul { padding: 0; list-style: none; }
 
 .kicker { color: var(--muted); margin-bottom: 10px; }
 
+.dev-tag {
+  display: inline-block;
+  margin-left: 0.35em;
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  white-space: nowrap;
+  vertical-align: 0.22em;
+}
+
 /* ---------- Downloads: spec sheet ---------- */
 
+.spec {
+  display: grid;
+  gap: 10px;
+  margin-top: 10px;
+}
 .spec-row {
   display: grid;
   grid-template-columns: 56px minmax(0, 1.5fr) minmax(0, 0.8fr) minmax(230px, 0.9fr);
   gap: 28px;
-  padding: 36px 0 40px;
-  border-bottom: 1px solid var(--line);
+  padding: 28px 22px 30px;
+  border: 1px solid var(--line);
+  background: var(--panel);
 }
 .spec-idx { color: var(--muted); padding-top: 6px; }
 .spec-main h3 {
@@ -269,13 +288,19 @@ ol, ul { padding: 0; list-style: none; }
 
 /* ---------- Games ---------- */
 
+.games {
+  display: grid;
+  gap: 10px;
+  margin-top: 10px;
+}
 .game {
   display: grid;
   grid-template-columns: 56px minmax(0, 1.6fr) minmax(0, 0.9fr) minmax(200px, 0.7fr);
   gap: 28px;
   align-items: center;
-  padding: 30px 0;
-  border-bottom: 1px solid var(--line);
+  padding: 24px 22px;
+  border: 1px solid var(--line);
+  background: var(--panel);
 }
 .game-idx { color: var(--muted); }
 .game-main h3 {
@@ -374,11 +399,11 @@ ol, ul { padding: 0; list-style: none; }
   .section-head { grid-template-columns: auto 1fr; }
   .section-note { grid-column: 1 / -1; text-align: left; }
 
-  .spec-row { grid-template-columns: 1fr; gap: 18px; padding: 28px 0 32px; }
+  .spec-row { grid-template-columns: 1fr; gap: 18px; padding: 22px 16px 24px; }
   .spec-idx { display: none; }
   .spec-meta, .spec-actions { grid-column: 1; grid-row: auto; }
 
-  .game { grid-template-columns: 1fr; gap: 14px; padding: 26px 0; }
+  .game { grid-template-columns: 1fr; gap: 14px; padding: 20px 16px; }
   .game-idx { display: none; }
   .game .status, .game .btn, .game-nolink { grid-column: 1; grid-row: auto; }
   .game-nolink { display: none; }
@@ -399,8 +424,10 @@ ol, ul { padding: 0; list-style: none; }
   grid-template-columns: minmax(0, 1fr) minmax(230px, 0.32fr);
   gap: 28px;
   align-items: center;
-  padding: 26px 0 28px;
-  border-bottom: 1px solid var(--line);
+  margin-top: 10px;
+  padding: 22px;
+  border: 1px solid var(--line);
+  background: var(--panel);
 }
 .spawn-app .kicker { margin-bottom: 8px; }
 .spawn-app-title {
@@ -412,5 +439,44 @@ ol, ul { padding: 0; list-style: none; }
 .spawn-app-desc { margin-top: 10px; color: #cfcec8; max-width: 60ch; }
 
 @media (max-width: 760px) {
-  .spawn-app { grid-template-columns: 1fr; gap: 18px; padding: 22px 0 26px; }
+  .spawn-app { grid-template-columns: 1fr; gap: 18px; padding: 18px 16px; }
 }
+
+/* ---------- Install notes ---------- */
+
+.install-notes {
+  display: grid;
+  gap: 8px;
+  margin-top: 18px;
+}
+.note {
+  border: 1px solid var(--line);
+  background: var(--panel);
+}
+.note summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 14px 18px;
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.note summary::-webkit-details-marker { display: none; }
+.note summary:hover,
+.note[open] summary { color: var(--bone); }
+.note ol {
+  margin: 0;
+  padding: 0 18px 16px 36px;
+  list-style: decimal;
+  color: #cfcec8;
+  display: grid;
+  gap: 8px;
+}
+.note code {
+  font-family: var(--mono);
+  font-size: 0.86em;
+  color: var(--bone);
+}
+.note strong { color: var(--bone); font-weight: 600; }
