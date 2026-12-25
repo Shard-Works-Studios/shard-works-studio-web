@@ -23,6 +23,12 @@ const RELEASES = [
       "download-linux": /^ShardfallLauncher\.x86_64$/i,
     },
   },
+  {
+    id: "chatterbox",
+    repo: "Shard-Works-Studios/Off-Brand-Stream-Tools-Releases",
+    tagPrefix: "chatterbox-",
+    files: { download: /^Chatterbox-.*\.AppImage$/i },
+  },
 ];
 
 const versionParts = (tag) => (String(tag).match(/\d+(?:\.\d+)*/)?.[0] ?? "").split(".").map(Number);
